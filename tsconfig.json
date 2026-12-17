@@ -1,4 +1,4 @@
 {
-  "extends": "@gameroman/config/ts/isolated",
-  "include": ["**/src/*.ts"]
+  "extends": "@gameroman/config/ts",
+  "include": ["**/*.ts"]
 }

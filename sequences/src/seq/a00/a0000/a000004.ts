@@ -1,8 +1,9 @@
 import { defineSequence } from "#shared/define";
 
 export default defineSequence({
+  id: "A000004",
   offset: 0,
   *generator() {
-    yield 0;
+    while (true) yield 0n;
   },
 });
