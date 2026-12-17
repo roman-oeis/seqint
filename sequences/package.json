@@ -1,0 +1,9 @@
+{
+  "name": "seqint",
+  "version": "0.0.0",
+  "license": "MIT",
+  "imports": {
+    "#seq/*": "./src/seq/*.ts",
+    "#shared/*": "./src/shared/*.ts"
+  }
+}
