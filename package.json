@@ -11,6 +11,7 @@
   "scripts": {
     "lint": "oxlint",
     "format": "oxfmt",
+    "new": "bun run --cwd sequences new",
     "test": "bun run --cwd sequences test"
   },
   "devDependencies": {

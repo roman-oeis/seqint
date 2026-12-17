@@ -8,6 +8,7 @@
     "#test/*": "./test/*.ts"
   },
   "scripts": {
+    "new": "bun run scripts/new.ts",
     "test": "bun test --dots"
   },
   "devDependencies": {
