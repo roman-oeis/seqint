@@ -11,8 +11,7 @@
   "scripts": {
     "lint": "oxlint",
     "format": "oxfmt",
-    "test": "bun run --cwd sequences test",
-    "fetch-oeis": "bun run --cwd sequences fetch-oeis"
+    "test": "bun run --cwd sequences test"
   },
   "devDependencies": {
     "@gameroman/config": "0.3.0",

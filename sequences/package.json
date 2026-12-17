@@ -8,7 +8,6 @@
     "#test/*": "./test/*.ts"
   },
   "scripts": {
-    "fetch-oeis": "bun ./scripts/fetch-oeis.ts fetch-oeis",
     "test": "bun test --dots"
   },
   "devDependencies": {

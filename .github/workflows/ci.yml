@@ -31,16 +31,5 @@ jobs:
       - name: Lint code
         run: bun run lint
 
-      - name: Cache OEIS stripped data
-        id: cache-oeis
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        with:
-          path: sequences/.data/stripped
-          key: oeis-stripped-${{ runner.os }}-v1
-
-      - name: Download stripped data
-        if: steps.cache-oeis.outputs.cache-hit != 'true'
-        run: bun fetch-oeis
-
       - name: Run tests
         run: bun run test
