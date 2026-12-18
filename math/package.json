@@ -4,8 +4,8 @@
   "license": "MIT",
   "type": "module",
   "exports": {
+    "./binomial": "./dist/binomial.mjs",
     "./digitsum": "./dist/digitsum.mjs",
-    "./product": "./dist/product.mjs",
     "./sum": "./dist/sum.mjs",
     "./package.json": "./package.json"
   },
