@@ -12,7 +12,8 @@
     "lint": "oxlint",
     "format": "oxfmt",
     "new": "bun run --cwd sequences new",
-    "test": "bun run --cwd sequences test"
+    "test": "bun run --cwd sequences test",
+    "build": "bun run --cwd math build"
   },
   "devDependencies": {
     "@gameroman/config": "0.3.0",

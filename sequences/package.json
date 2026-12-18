@@ -2,6 +2,7 @@
   "name": "seqint",
   "version": "0.0.0",
   "license": "MIT",
+  "type": "module",
   "imports": {
     "#seq/*": "./src/seq/*.ts",
     "#shared/*": "./src/shared/*.ts",
@@ -10,6 +11,9 @@
   "scripts": {
     "new": "bun run scripts/new.ts",
     "test": "bun test --dots"
+  },
+  "dependencies": {
+    "@seqint/math": "workspace:*"
   },
   "devDependencies": {
     "@gameroman/config": "0.3.0",
